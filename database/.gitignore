@@ -1,0 +1,7 @@
+# Ignore actual database config file (contains sensitive credentials)
+config.php
+
+# Ignore database dumps
+*.sql.gz
+*.sql.bak
+*.dump
